@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#020b14;
+
+    overflow:hidden;
+}
+
+.background{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+    radial-gradient(circle,#00e5ff15 2px,transparent 2px);
+
+    background-size:40px 40px;
+
+    animation:move 15s linear infinite;
+}
+
+@keyframes move{
+
+    from{transform:translateY(0);}
+    to{transform:translateY(40px);}
+}
+
+.calculator{
+
+    position:relative;
+
+    width:380px;
+
+    background:#08111d;
+
+    border:2px solid cyan;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 0 15px cyan,
+    0 0 35px cyan,
+    inset 0 0 15px cyan;
+}
+
+h1{
+
+    text-align:center;
+
+    color:cyan;
+
+    margin-bottom:20px;
+
+    text-shadow:0 0 10px cyan;
+}
+
+#display{
+
+    width:100%;
+
+    height:70px;
+
+    background:#000;
+
+    color:#00ffff;
+
+    border:none;
+
+    outline:none;
+
+    font-size:30px;
+
+    text-align:right;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border-radius:12px;
+
+    box-shadow:
+    inset 0 0 15px cyan;
+}
+
+.buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:15px;
+}
+
+button{
+
+    height:70px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    background:#13263a;
+
+    color:white;
+
+    transition:.25s;
+
+    box-shadow:
+    0 0 10px #00d9ff50;
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    background:cyan;
+
+    color:black;
+
+    box-shadow:
+    0 0 20px cyan,
+    0 0 40px cyan;
+}
+
+.operator{
+
+    background:#0f4c75;
+
+    color:cyan;
+}
+
+.operator:hover{
+
+    background:cyan;
+}
+
+.red{
+
+    background:#6b0000;
+
+    color:white;
+}
+
+.red:hover{
+
+    background:red;
+
+    box-shadow:
+    0 0 20px red,
+    0 0 40px red;
+}
+
+.equal{
+
+    background:#00d9ff;
+
+    color:black;
+
+    grid-row:span 2;
+
+    height:155px;
+
+    font-weight:bold;
+}
+
+.equal:hover{
+
+    background:#00ffff;
+}
+
+.zero{
+
+    grid-column:span 2;
+}
+
+@media(max-width:450px){
+
+.calculator{
+
+width:95%;
+}
+
+button{
+
+height:60px;
+
+font-size:20px;
+}
+
+#display{
+
+font-size:24px;
+}
+
+}
